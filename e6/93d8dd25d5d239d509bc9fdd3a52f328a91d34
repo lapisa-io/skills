@@ -1,0 +1,18 @@
+LICENSE
+  h_093079bc0942b8 1-21
+README.md
+  h_093079bc0942b8 1-27
+skills/lapisa/SKILL.md
+  h_093079bc0942b8 1-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e693d8dd25d5d239d509bc9fdd3a52f328a91d34",
+  "prompts": {},
+  "humans": {
+    "h_093079bc0942b8": {
+      "author": "BlueT - Matthew Lien - 練喆明 <BlueT@BlueT.org>"
+    }
+  }
+}
