@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.1.0",
+  "name": "lapisa",
+  "version": "1.0.0",
+  "description": "Static dependency compatibility review for Python, JavaScript/TypeScript, and Go pull requests.",
+  "author": {
+    "name": "Lapisa",
+    "url": "https://lapisa.io"
+  },
+  "homepage": "https://lapisa.io",
+  "repository": "https://github.com/lapisa-io/skills",
+  "license": "MIT",
+  "skills": [
+    {
+      "name": "lapisa",
+      "path": "skills/lapisa/SKILL.md"
+    }
+  ]
+}
